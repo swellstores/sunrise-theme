@@ -3,6 +3,7 @@
 	"name": "Sunrise",
 	"description": "A sleek, fast, and modern ecommerce theme.",
 	"type": "theme",
+	"support_email": "support@swell.is",
 	"version": "1.0.124",
 	"theme": {
 		"storefront": {
